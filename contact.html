@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" class="page-contact">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Founders Live Nakuru | Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Founders Live <span class="muted">Nakuru</span></div>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+      <a href="signup.html" class="nav-link cta">Sign Up</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌓</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="contact-hero">
+      <h1>Contact Us</h1>
+      <p class="lead">Questions about the event? Reach out — we’ll respond within 48 hours.</p>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <form id="contactForm" class="contact-form" novalidate>
+          <label>
+            <span>Name</span>
+            <input type="text" id="contactName" required />
+            <small class="error" data-for="contactName"></small>
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" id="contactEmail" required />
+            <small class="error" data-for="contactEmail"></small>
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea id="contactMessage" rows="5" required></textarea>
+            <small class="error" data-for="contactMessage"></small>
+          </label>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="contactResponse" class="response"></p>
+        </form>
+      </div>
+
+      <div>
+        <h3>Venue</h3>
+        <p>Join us at the Nakuru Innovation Hub — map and transport details below.</p>
+
+        <!-- Google Maps embed for Nakuru (approx coordinates) -->
+        <div class="map-wrap">
+          <iframe
+            title="Nakuru map"
+            src="https://www.google.com/maps?q=Nakuru+Kenya&output=embed"
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <div class="social-links">
+          <a href="https://twitter.com/" target="_blank" rel="noopener">Twitter</a>
+          <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+          <a href="mailto:hello@founderslivenakuru.org">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2025 Founders Live Nakuru</div>
+  </footer>
+</body>
+</html>
